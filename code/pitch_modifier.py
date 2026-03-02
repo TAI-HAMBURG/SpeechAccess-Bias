@@ -108,6 +108,7 @@ def main() -> None:
 
     pitch_df = pd.read_csv(PITCH_PATH)
     pitch_df = pitch_df.rename(columns={"audio_file_1": "audio_file"})
+    pitch_df["pitch_1"] = pitch_df["pitch"]
 
     # Clean audio path
     df["audio_file"] = df["audio_file"].str.replace("_shifted", "", regex=False)
